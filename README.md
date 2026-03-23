@@ -2,25 +2,18 @@
 
 **Lead Python engineer for workflow automation, internal tools, and AI-assisted systems.**
 
-I help B2B teams replace fragile manual workflows with reliable Python-based software — from FastAPI APIs to AI-powered document processing.
-
-### What I build
-
-- **Workflow automation** — turn manual ops into software that runs itself
-- **AI-assisted systems** — document extraction, classification, retrieval, human-in-the-loop workflows
-- **Internal tools & platforms** — admin panels, dashboards, bulk operations that unblock your team
-- **Backend modernization** — performance, reliability, and test coverage for production Python systems
+EU-based. I help B2B teams replace manual workflows with reliable Python software — GDPR-aware, AI Act-ready, delivered with fixed scope and clear handoff.
 
 ### How I work
 
 Fixed-scope engagements with clear deliverables:
 
-| Offer | What you get |
-|-------|-------------|
-| **Discovery Day** | Workflow audit + written recommendation |
-| **Delivery Sprint** | One workflow or feature shipped end-to-end (2 weeks) |
-| **AI Workflow Pilot** | Document processing or classification system deployed with human review |
-| **Retainer** | Ongoing technical leadership after we've shipped together |
+| Offer | What you get | Starting at |
+|-------|-------------|-------------|
+| **Discovery Day** | Workflow audit + written recommendation | €1,000 |
+| **Delivery Sprint** | One workflow or feature shipped end-to-end (2 weeks) | €6,000 |
+| **AI Workflow Pilot** | Document processing or classification with human review | €6,000 |
+| **Retainer** | Ongoing technical leadership after we've shipped together | €500/mo |
 
 ### Selected work
 
@@ -29,9 +22,12 @@ Fixed-scope engagements with clear deliverables:
 | [Interview Simulator](https://github.com/codeswiftr/interview-simulator) | Full-stack product with billing (2,000+ tests) | FastAPI, React, Stripe |
 | [Graph RAG Blueprint](https://github.com/bogdan-veliscu/graph-rag-blueprint) | AI + knowledge graphs on hard domain (legal docs) | Python, Neo4j, LLMs |
 | [FORGE](https://github.com/neoforge-dev/forge) | Systems architecture at scale (4,000+ tests) | Go, SQLite, HTTP API |
-| [Voice Coach](https://github.com/brandfocus-ai/voice-coach) | Second AI product, engineering discipline (1,540 tests) | FastAPI, PostgreSQL |
 | [Code Atlas](https://github.com/codeswiftr/code-atlas) | Data pipeline: unstructured → structured knowledge | Python, Claude |
-| [Tech Diligence Snapshot](https://github.com/codeswiftr/tech-diligence-snapshot) | Business workflow automation (due diligence) | Python |
+
+### Currently working on
+
+- AI document extraction pilots for EU insurance and legal firms
+- Newsletter on workflow automation and practical AI systems ([subscribe](https://bogdanveliscu.substack.com))
 
 ### Get in touch
 
