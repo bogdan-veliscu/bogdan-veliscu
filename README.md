@@ -1,50 +1,41 @@
-### Hi there 👋
-- 🔭 I’m currently working on Python IoT and React
-- 🌱 I’m currently learning Python, Django, React Native, SwiftUI
-- 📫 How to reach me: check out: [mumchef.io](https://mumchef.io) and [codeswiftr.com](https://codeswiftr.com)
+## Bogdan Veliscu
 
+**Lead Python engineer for workflow automation, internal tools, and AI-assisted systems.**
 
-[![Bogdan's github stats](https://github-readme-stats.vercel.app/api?username=bogdan-veliscu&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+I help B2B teams replace fragile manual workflows with reliable Python-based software — from FastAPI APIs to AI-powered document processing.
 
-<div style="display: inline_block"><br>
+### What I build
 
-  
-  <img align="center" alt="Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  
-  <img align="center" alt="Javascript" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-  
-  <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg"> 
-  
-  <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  
-  <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  
-  <img align="center" alt="iOS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg">
-  
-  <img align="center" alt="Vim" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vim/vim-original.svg">
-  <img align="center" alt="Vscode" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
-  <img align="center" alt="Docker" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
-   <img align="center" alt="AWS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original.svg">
-</div>
+- **Workflow automation** — turn manual ops into software that runs itself
+- **AI-assisted systems** — document extraction, classification, retrieval, human-in-the-loop workflows
+- **Internal tools & platforms** — admin panels, dashboards, bulk operations that unblock your team
+- **Backend modernization** — performance, reliability, and test coverage for production Python systems
 
-##
+### How I work
 
-![visitors](https://visitor-badge-reloaded.herokuapp.com/badge?page_id=claick-oliveira&color=00df00)
+Fixed-scope engagements with clear deliverables:
 
-[![Contact me on Codementor](https://www.codementor.io/m-badges/bogdanveliscu/im-a-cm-b.svg)](https://www.codementor.io/@bogdanveliscu?refer=badge)
+| Offer | What you get |
+|-------|-------------|
+| **Discovery Day** | Workflow audit + written recommendation |
+| **Delivery Sprint** | One workflow or feature shipped end-to-end (2 weeks) |
+| **AI Workflow Pilot** | Document processing or classification system deployed with human review |
+| **Retainer** | Ongoing technical leadership after we've shipped together |
 
+### Selected work
 
-<!--
-**bogdan-veliscu/bogdan-veliscu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| Project | What it proves | Stack |
+|---------|---------------|-------|
+| [Interview Simulator](https://github.com/codeswiftr/interview-simulator) | Full-stack product with billing (2,000+ tests) | FastAPI, React, Stripe |
+| [Graph RAG Blueprint](https://github.com/bogdan-veliscu/graph-rag-blueprint) | AI + knowledge graphs on hard domain (legal docs) | Python, Neo4j, LLMs |
+| [FORGE](https://github.com/neoforge-dev/forge) | Systems architecture at scale (4,000+ tests) | Go, SQLite, HTTP API |
+| [Voice Coach](https://github.com/brandfocus-ai/voice-coach) | Second AI product, engineering discipline (1,540 tests) | FastAPI, PostgreSQL |
+| [Code Atlas](https://github.com/codeswiftr/code-atlas) | Data pipeline: unstructured → structured knowledge | Python, Claude |
+| [Tech Diligence Snapshot](https://github.com/codeswiftr/tech-diligence-snapshot) | Business workflow automation (due diligence) | Python |
 
-Here are some ideas to get you started:
+### Get in touch
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Site:** [bogdanveliscu.com](https://bogdanveliscu.com)
+- **LinkedIn:** [bogdan-veliscu](https://www.linkedin.com/in/bogdan-veliscu)
+- **Book a call:** [calendly.com/bogdan-veliscu/meet](https://calendly.com/bogdan-veliscu/meet)
+- **Email:** bogdan@codeswiftr.com
