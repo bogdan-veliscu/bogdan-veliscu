@@ -1,8 +1,8 @@
 ## Bogdan Veliscu
 
-**Lead Python engineer for workflow automation, internal tools, and AI-assisted systems.**
+**Senior Python engineer building workflow automation, internal tools, and practical AI systems for B2B teams.**
 
-EU-based. I help B2B teams replace manual workflows with reliable Python software — GDPR-aware, AI Act-ready, delivered with fixed scope and clear handoff.
+EU-based. I help B2B teams turn messy operational workflows into reliable Python software: extraction pipelines, back-office automation, internal tools, and human-reviewed AI pilots.
 
 ### How I work
 
@@ -19,10 +19,10 @@ Fixed-scope engagements with clear deliverables:
 
 | Project | What it proves | Stack |
 |---------|---------------|-------|
-| [Interview Simulator](https://github.com/codeswiftr/interview-simulator) | Full-stack product with billing (2,000+ tests) | FastAPI, React, Stripe |
-| [Graph RAG Blueprint](https://github.com/bogdan-veliscu/graph-rag-blueprint) | AI + knowledge graphs on hard domain (legal docs) | Python, Neo4j, LLMs |
-| [FORGE](https://github.com/neoforge-dev/forge) | Systems architecture at scale (4,000+ tests) | Go, SQLite, HTTP API |
-| [Code Atlas](https://github.com/codeswiftr/code-atlas) | Data pipeline: unstructured → structured knowledge | Python, Claude |
+| [Interview Simulator](https://github.com/codeswiftr/interview-simulator) | Interview-prep product surface; free tier live, paid path under verification | FastAPI, React, Stripe |
+| [Graph RAG Blueprint](https://github.com/bogdan-veliscu/graph-rag-blueprint) | Legal-document GraphRAG blueprint with explainable citations and sample-data pipeline | Python, FalkorDB, LLMs |
+| [FORGE](https://github.com/neoforge-dev/forge) | Self-hosted multi-agent operations layer; public distribution cleanup in progress | Go, SQLite, HTTP API |
+| [Code Atlas](https://github.com/codeswiftr/code-atlas) | Claude-session logs transformed into searchable knowledge graph memory | Python, TypeScript |
 
 ### Currently working on
 
